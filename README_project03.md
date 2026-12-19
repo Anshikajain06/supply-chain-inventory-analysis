@@ -3,8 +3,8 @@
 An end-to-end data analyst project built in Microsoft Excel: cleaning a 15,000-record supply chain dataset, analysing stock levels, supplier performance, delivery delays and product profitability, and presenting the results in an Excel dashboard.
 
 ![Dashboard](Dashboard.png)
-[pivot](pivot.png)
-[pivot](pivot1.png)
+[pivot1](pivot.png)
+[pivot2](pivot1.png)
 
 
 ## Objective
